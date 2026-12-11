@@ -24,6 +24,7 @@ stow tools
 stow -t ~/Library/Application\ Support/Code/User vscode
 stow vim
 stow gnupg
+stow fzf
 
 defaults write org.gpgtools.pinentry-mac UseKeychain -bool NO
 defaults write org.gpgtools.pinentry-mac DisableKeychain -bool YES
