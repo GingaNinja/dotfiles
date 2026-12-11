@@ -1,3 +1,7 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/dave.arkell/.docker/bin"
+# End of Docker Desktop section.
+
 #
 # Executes commands at login pre-zshrc.
 #
@@ -29,8 +33,8 @@ if [[ -o INTERACTIVE && -t 2 ]]; then
   # Print a random, hopefully interesting, adage.
 #  if (( $+commands[fortune] )); then
     #fortune -s
-    ~/random_doc.clj
-    print
+#    ~/random_doc.clj
+    #print
 #  fi
 fi >&2
 
@@ -110,3 +114,6 @@ fi
 # Added by OrbStack: command-line tools and integration
 # This won't be added again if you remove it.
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac

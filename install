@@ -4,10 +4,13 @@ brew install --cask temurin@25
 brew trust clojure/tools
 brew tap amar1729/formulae
 brew trust --formula romkatv/powerlevel10k/powerlevel10k
-brew install stow tmux tmuxpack/tpack/tpack figlet git romkatv/powerlevel10k/powerlevel10k eza perl bat helix fzf clojure/tools/clojure borkdude/brew/babashka chordii ghostscript pinentry-mac pass gitui nvim wget coreutils gnu-sed browserpass
+brew install stow tmux tmuxpack/tpack/tpack figlet git romkatv/powerlevel10k/powerlevel10k eza perl bat helix fzf clojure/tools/clojure borkdude/brew/babashka ghostscript pinentry-mac pass gitui nvim wget coreutils gnu-sed browserpass typst skopeo zsh-completions k9s docker jq helm kubectl harbor-cli rectangle go
 brew install --cask font-hack-nerd-font font-meslo-lg-nerd-font
 brew install --cask visual-studio-code
+brew install --cask ghostty
 brew install --cask synology-drive
+
+cargo install --git https://github.com/Myriad-Dreamin/tinymist --locked tinymist-cli
 
 PREFIX='/opt/homebrew/opt/browserpass' make hosts-chrome-user -f '/opt/homebrew/opt/browserpass/lib/browserpass/Makefile'
 
